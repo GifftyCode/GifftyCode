@@ -1,6 +1,10 @@
 
 
-I'm a **Full-Stack Developer based in Abuja, Nigeria** who builds production-ready web and mobile products end to end — interfaces, APIs, databases, authentication, payments and deployment.
+# 👋 Hi, I'm Uloka Ngozi Gift
+
+💻 Full Stack Developer | 🤝 Customer Experience Specialist | 🎓 AI/ML Master degree holder
+
+I builds production-ready web and mobile products end to end — interfaces, APIs, databases, authentication, payments and deployment.
 
 I run **[Azia Digital Solutions](https://azia.space)**, where I take client projects from requirements (PRDs) to launch: a real-estate platform with an admin CRM, a biomedical e-commerce store, and a cooperative lending app for iOS and Android.
 
@@ -13,7 +17,6 @@ I run **[Azia Digital Solutions](https://azia.space)**, where I take client proj
 * 🧱 Hands-on with **MongoDB, PHP/Laravel, Convex, Firebase and WordPress** plugin development
 * 🔐 Experienced in **role-based access, secure APIs, payment integration (Paystack) and audit-ready data design**
 * 📈 Grew from frontend into **full-stack engineering**, with a habit of learning in public
-* 🎓 A **Master degree holder in AI/ML at Miva Open University** and a **B.Sc. in Computer Science in view with the University of the People**, building on a **B.Sc. in Statistics**
 * 🧠 Working toward **Machine Learning Engineering** and technology that serves real communities
 * 🤝 Open to **full-time roles, freelance projects and collaborations**
 
