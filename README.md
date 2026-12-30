@@ -79,7 +79,7 @@ I run **[Azia Digital Solutions](https://azia.space)**, where I take client proj
 
 ## 🧩 Featured Projects
 
-### 💸 [Azia Lenders & Cooperative](https://github.com/GifftyCode/Azia-Lenders)
+### 💸 [Azia Lenders & Cooperative](https://github.com/GifftyCode/Azia-Lenders) · [azia.lender](https://lenders.azia.space/)
 > Mobile-first lending **and** cooperative-society platform — iOS & Android app, REST API and staff console.
  
 <p>
@@ -119,7 +119,7 @@ I run **[Azia Digital Solutions](https://azia.space)**, where I take client proj
  
 ---
  
-### 🧬 [Lisam Biomedicals](https://github.com/GifftyCode/LisamBiomedicals)
+### 🧬 [Lisam Biomedicals](https://github.com/GifftyCode/LisamBiomedicals) . [lisambiomedicals.com](https://lisambiomedicals.com/)
 > Corporate site turned **e-commerce store** for an IVF equipment, consumables and embryologist-training company.
  
 <p>
